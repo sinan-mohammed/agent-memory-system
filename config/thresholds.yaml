@@ -1,0 +1,2 @@
+forgetting_threshold: 0.6
+recency_decay_seconds: 3600

@@ -1,0 +1,20 @@
+{"id": "6287794b-1420-41ef-b610-b0d788b7937b", "text": "FAISS is a vector similarity library", "timestamp": 1770098182.173774}
+{"id": "23f04d5b-66b4-468a-b811-1c8c1f1ee4f6", "text": "ChromaDB stores embeddings", "timestamp": 1770098182.2074409}
+{"id": "dbb805b0-8407-4c3e-936a-cb72a299341d", "text": "Short term memory is temporary", "timestamp": 1770098182.2324393}
+{"id": "46312c9b-c56a-4b8a-920b-e6b053ca0a47", "text": "Python is used for AI agents", "timestamp": 1770098182.25545}
+{"id": "e63944ab-bc9a-4bde-ae51-9e4c06b04901", "text": "FAISS is a vector similarity library", "timestamp": 1770098297.4332173}
+{"id": "a53491f1-4f74-42c1-aa85-974f1ad01f00", "text": "ChromaDB stores embeddings", "timestamp": 1770098297.4677134}
+{"id": "6d07ec36-3254-4c76-bf36-c259e4feb4c5", "text": "Short term memory is temporary", "timestamp": 1770098297.487703}
+{"id": "6a3494e1-8175-4539-88f7-2ff771429ed2", "text": "Python is used for AI agents", "timestamp": 1770098297.508703}
+{"id": "29b2c2ef-1455-4f5d-9ed9-2cddd46acd84", "text": "FAISS is a vector similarity library", "timestamp": 1770098431.1556978}
+{"id": "3f835bfc-1fd5-4bc6-aeaa-9d4dc964b128", "text": "ChromaDB stores embeddings", "timestamp": 1770098431.1676977}
+{"id": "08cba984-d8b5-4e0d-8244-295952e0ecce", "text": "Temporary data not reused", "timestamp": 1770098431.1777036}
+{"id": "50498695-4294-4b65-99b0-c00b0f9275ed", "text": "Old unused configuration value", "timestamp": 1770098431.1902082}
+{"id": "c0ebccf6-aeab-4273-867b-90e86c2bc307", "text": "ChromaDB is used for vector storage", "low_value": false, "timestamp": 1770098643.3839722}
+{"id": "674bb161-661f-4e3c-a6c1-ced02b8b68e7", "text": "Short term memory is temporary", "low_value": false, "timestamp": 1770098643.3949754}
+{"id": "c6c57305-0a62-4e68-9af7-92554f3faaa0", "text": "Unused debug flag", "low_value": true, "timestamp": 1770098643.4049735}
+{"id": "bfd0e903-ddf6-4126-817d-3b3c3b6843d1", "text": "Old temp variable", "low_value": true, "timestamp": 1770098643.4155161}
+{"id": "ad0ac6fd-30a5-452e-8aa1-80c0744fdc46", "text": "User struggles with gradient descent", "low_value": false, "timestamp": 1770098827.4748914}
+{"id": "86983c54-4336-46fc-a36e-6df73879ed55", "text": "User finds backpropagation confusing", "low_value": false, "timestamp": 1770098827.4878886}
+{"id": "ce5b57da-fda4-4149-b5a0-c75830c12dc7", "text": "User mastered linear regression", "low_value": true, "timestamp": 1770098827.4978893}
+{"id": "2421f040-2356-4c99-bd3a-c68f88b142c9", "text": "User memorized basic Python syntax", "low_value": true, "timestamp": 1770098827.5099785}

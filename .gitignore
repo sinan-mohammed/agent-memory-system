@@ -1,0 +1,19 @@
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Vector DB files
+chroma/
+.chromadb/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# HuggingFace / torch cache
+.cache/
+
+# OS junk
+Thumbs.db
+.DS_Store
